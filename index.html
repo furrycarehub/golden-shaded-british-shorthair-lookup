@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Golden Shaded British Shorthair Coat Code Lookup</title>
+  <style>
+    :root {
+      --bg: #fffaf0;
+      --card: #ffffff;
+      --ink: #2d2418;
+      --muted: #6f614f;
+      --line: #ead8b8;
+      --gold: #c99b35;
+      --soft: #f7ead0;
+      --green: #eff8ed;
+      --blue: #eef5fb;
+      --warn: #fff3d8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+    }
+
+    header {
+      padding: 44px 20px 28px;
+      background: linear-gradient(135deg, #fff4d8, #f6dfaa);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      line-height: 1.05;
+    }
+
+    h2 {
+      margin-top: 36px;
+      border-bottom: 2px solid var(--line);
+      padding-bottom: 8px;
+    }
+
+    h3 {
+      margin-bottom: 8px;
+    }
+
+    p {
+      margin: 8px 0;
+    }
+
+    .subtitle {
+      max-width: 780px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .callout {
+      margin: 24px 0;
+      padding: 18px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-left: 6px solid var(--gold);
+      border-radius: 14px;
+      box-shadow: 0 8px 22px rgba(97, 64, 17, 0.06);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin: 18px 0;
+    }
+
+    .mini-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 15px;
+    }
+
+    .mini-card strong {
+      display: block;
+      font-size: 1.05rem;
+      margin-bottom: 4px;
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 18px 0;
+    }
+
+    .filters a {
+      display: inline-block;
+      padding: 8px 11px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--card);
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 0.92rem;
+    }
+
+    .filters a:hover {
+      background: var(--soft);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: var(--card);
+      box-shadow: 0 8px 22px rgba(97, 64, 17, 0.06);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 1080px;
+    }
+
+    th,
+    td {
+      padding: 12px 10px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+      text-align: left;
+      font-size: 0.94rem;
+    }
+
+    th {
+      position: sticky;
+      top: 0;
+      background: #fff2d1;
+      z-index: 1;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: bold;
+      white-space: nowrap;
+    }
+
+    .common {
+      background: var(--green);
+    }
+
+    .medium {
+      background: var(--blue);
+    }
+
+    .rare {
+      background: var(--warn);
+    }
+
+    .very-rare {
+      background: #ffe3df;
+    }
+
+    .premium {
+      background: #f4e3ff;
+    }
+
+    .note {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    details {
+      margin: 12px 0;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 24px 20px;
+      background: #2d2418;
+      color: #f9ead0;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: #ffd778;
+    }
+
+    code {
+      background: #f3e2c3;
+      padding: 2px 5px;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Golden Shaded British Shorthair Coat Code Lookup</h1>
+      <p class="subtitle">
+        A quick-reference table for comparing golden shaded British Shorthair variants,
+        EMS-style coat codes, rarity, grooming needs, buyer checks, and closely related
+        British-type coat options.
+      </p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="callout">
+      <h2 style="margin-top:0;">Quick Reference</h2>
+      <div class="grid">
+        <div class="mini-card">
+          <strong>Best starting point</strong>
+          Black golden shaded, often written as <code>ny 11</code>, is the core reference look.
+        </div>
+        <div class="mini-card">
+          <strong>Rarest looks</strong>
+          Lilac, cinnamon, fawn, shell, and colourpoint golden variants are usually harder to find.
+        </div>
+        <div class="mini-card">
+          <strong>Lowest grooming load</strong>
+          British Shorthair variants usually need weekly brushing; British Longhair needs more.
+        </div>
+        <div class="mini-card">
+          <strong>Buyer priority</strong>
+          Confirm pedigree code, health screening, vaccination records, parent cats, and kitten socialization.
+        </div>
+      </div>
+      <p class="note">
+        Data compiled from and expanded on this guide to
+        <a href="https://furrycarehub.com/golden-shaded-british-shorthair/">Golden Shaded British Shorthair price, colors, and care</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>How to Use This Lookup</h2>
+      <div class="filters">
+        <a href="#golden-core">Golden core variants</a>
+        <a href="#dilute-golden">Dilute golden variants</a>
+        <a href="#pattern-variants">Pattern variants</a>
+        <a href="#related-british">Related British types</a>
+        <a href="#buyer-checks">Buyer checks</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <p>
+        Use the table to compare coat labels, likely EMS-style codes, visual appearance,
+        rarity, expected care level, and what to verify before buying. Codes can vary by
+        registry and breeder wording, so treat this as a buyer-facing reference rather than
+        a replacement for official pedigree paperwork.
+      </p>
+    </section>
+
+    <section>
+      <h2>Coat Variant Comparison Table</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Group</th>
+              <th>Variant / Lookup Name</th>
+              <th>Common Code</th>
+              <th>Visual Description</th>
+              <th>Rarity</th>
+              <th>Typical Price Tier</th>
+              <th>Grooming Load</th>
+              <th>Best Fit</th>
+              <th>Buyer Verification Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr id="golden-core">
+              <td>Golden core</td>
+              <td>Black Golden Shaded British Shorthair</td>
+              <td><code>BRI ny 11</code></td>
+              <td>Warm golden undercoat with black tipping; the classic rich golden shaded look.</td>
+              <td><span class="tag medium">Medium</span></td>
+              <td>High</td>
+              <td>Weekly brushing</td>
+              <td>Calm homes, families, apartment living</td>
+              <td>Ask for pedigree code, parent photos, kitten coat development photos, and health records.</td>
+            </tr>
+
+            <tr>
+              <td>Golden core</td>
+              <td>Black Golden Shell British Shorthair</td>
+              <td><code>BRI ny 12</code></td>
+              <td>Lighter shell effect with minimal dark tipping, often brightest on face, ears, and tail.</td>
+              <td><span class="tag rare">Rare</span></td>
+              <td>Very high</td>
+              <td>Weekly brushing</td>
+              <td>Buyers wanting a lighter, high-contrast golden look</td>
+              <td>Check whether the registry records this as shell, shaded, or another breeder label.</td>
+            </tr>
+
+            <tr id="dilute-golden">
+              <td>Dilute golden</td>
+              <td>Blue Golden Shaded British Shorthair</td>
+              <td><code>BRI ay 11</code></td>
+              <td>Golden base softened by cool blue-gray tipping; pastel and lower-contrast than black golden.</td>
+              <td><span class="tag rare">Rare</span></td>
+              <td>Very high</td>
+              <td>Weekly brushing</td>
+              <td>Quiet homes, buyers who prefer soft coloring</td>
+              <td>Confirm that “blue golden” refers to dilution, not simply a gray kitten photo.</td>
+            </tr>
+
+            <tr>
+              <td>Dilute golden</td>
+              <td>Blue Golden Shell British Shorthair</td>
+              <td><code>BRI ay 12</code></td>
+              <td>Very light golden coat with cool blue tipping limited mostly to the extremities.</td>
+              <td><span class="tag very-rare">Very rare</span></td>
+              <td>Premium</td>
+              <td>Weekly brushing</td>
+              <td>Experienced buyers comparing subtle coat differences</td>
+              <td>Request natural-light photos at multiple ages because shell contrast can be subtle.</td>
+            </tr>
+
+            <tr>
+              <td>Golden core</td>
+              <td>Chocolate Golden Shaded British Shorthair</td>
+              <td><code>BRI by 11</code></td>
+              <td>Warm caramel-gold coat with chocolate brown tipping.</td>
+              <td><span class="tag rare">Rare</span></td>
+              <td>Very high</td>
+              <td>Weekly brushing</td>
+              <td>Buyers wanting warmer brown tones</td>
+              <td>Verify chocolate lineage and avoid vague “brown golden” listings without paperwork.</td>
+            </tr>
+
+            <tr>
+              <td>Golden core</td>
+              <td>Chocolate Golden Shell British Shorthair</td>
+              <td><code>BRI by 12</code></td>
+              <td>Lighter caramel-gold shell look with reduced chocolate tipping.</td>
+              <td><span class="tag very-rare">Very rare</span></td>
+              <td>Premium</td>
+              <td>Weekly brushing</td>
+              <td>Collectors or show-focused homes</td>
+              <td>Ask how the breeder distinguishes shell from shaded in their registry system.</td>
+            </tr>
+
+            <tr>
+              <td>Dilute golden</td>
+              <td>Lilac Golden Shaded British Shorthair</td>
+              <td><code>BRI cy 11</code></td>
+              <td>Soft purple-gray or beige-lilac tipping over a warm golden base.</td>
+              <td><span class="tag very-rare">Very rare</span></td>
+              <td>Premium</td>
+              <td>Weekly brushing</td>
+              <td>Quiet households, buyers wanting a pastel coat</td>
+              <td>Confirm dilution genetics and compare kitten photos to adult relatives.</td>
+            </tr>
+
+            <tr>
+              <td>Dilute golden</td>
+              <td>Cinnamon Golden Shaded British Shorthair</td>
+              <td><code>BRI oy 11</code></td>
+              <td>Warm cinnamon tipping with a glowing golden base; usually lighter than chocolate golden.</td>
+              <td><span class="tag very-rare">Very rare</span></td>
+              <td>Premium</td>
+              <td>Weekly brushing</td>
+              <td>Specialist color buyers</td>
+              <td>Require clear pedigree documentation; cinnamon lines are less common.</td>
+            </tr>
+
+            <tr>
+              <td>Dilute golden</td>
+              <td>Fawn Golden Shaded British Shorthair</td>
+              <td><code>BRI py 11</code></td>
+              <td>Very soft beige-fawn tipping over golden undercoat; low-contrast pastel appearance.</td>
+              <td><span class="tag very-rare">Very rare</span></td>
+              <td>Premium</td>
+              <td>Weekly brushing</td>
+              <td>Experienced buyers comfortable verifying rare color claims</td>
+              <td>Ask for parent codes and genetic/color explanation from the breeder.</td>
+            </tr>
+
+            <tr id="pattern-variants">
+              <td>Pattern variant</td>
+              <td>Black Golden Ticked British Shorthair</td>
+              <td><code>BRI ny 25</code></td>
+              <td>Golden coat with ticked banding rather than a smooth shaded look.</td>
+              <td><span class="tag rare">Rare</span></td>
+              <td>High to very high</td>
+              <td>Weekly brushing</td>
+              <td>Buyers who like a more textured coat pattern</td>
+              <td>Confirm whether the kitten is ticked, shaded, or tabby-marked.</td>
+            </tr>
+
+            <tr>
+              <td>Pattern variant</td>
+              <td>Black Golden Spotted British Shorthair</td>
+              <td><code>BRI ny 24</code></td>
+              <td>Golden background with visible spotted tabby pattern.</td>
+              <td><span class="tag medium">Medium to rare</span></td>
+              <td>High</td>
+              <td>Weekly brushing</td>
+              <td>Buyers who want visible patterning rather than smooth shading</td>
+              <td>Check whether spots remain clear as the kitten matures.</td>
+            </tr>
+
+            <tr>
+              <td>Pattern variant</td>
+              <td>Black Golden Classic Tabby British Shorthair</td>
+              <td><code>BRI ny 22</code></td>
+              <td>Golden base with broad, marbled classic tabby markings.</td>
+              <td><span class="tag medium">Medium</span></td>
+              <td>Medium to high</td>
+              <td>Weekly brushing</td>
+              <td>Buyers who prefer bolder pattern contrast</td>
+              <td>Confirm classic tabby pattern instead of shaded tipping.</td>
+            </tr>
+
+            <tr>
+              <td>Pattern variant</td>
+              <td>Black Golden Mackerel Tabby British Shorthair</td>
+              <td><code>BRI ny 23</code></td>
+              <td>Golden base with narrow stripe patterning.</td>
+              <td><span class="tag medium">Medium</span></td>
+              <td>Medium to high</td>
+              <td>Weekly brushing</td>
+              <td>Buyers who like a more traditional tabby look</td>
+              <td>Ask for photos showing side pattern and tail rings.</td>
+            </tr>
+
+            <tr>
+              <td>Point variant</td>
+              <td>Black Golden Shaded Colourpoint British Shorthair</td>
+              <td><code>BRI ny 11 33</code></td>
+              <td>Golden shaded pattern combined with colourpoint expression; usually blue eyes.</td>
+              <td><span class="tag very-rare">Very rare</span></td>
+              <td>Premium</td>
+              <td>Weekly brushing</td>
+              <td>Specialist buyers wanting both golden shading and point traits</td>
+              <td>Confirm eye color, point code, and whether points darken with age.</td>
+            </tr>
+
+            <tr>
+              <td>Point variant</td>
+              <td>Blue Golden Shaded Colourpoint British Shorthair</td>
+              <td><code>BRI ay 11 33</code></td>
+              <td>Cool blue-golden shaded look with colourpoint patterning.</td>
+              <td><span class="tag very-rare">Very rare</span></td>
+              <td>Premium</td>
+              <td>Weekly brushing</td>
+              <td>Buyers seeking a softer point-and-gold combination</td>
+              <td>Ask for pedigree code and parent examples because early kitten color may be pale.</td>
+            </tr>
+
+            <tr id="related-british">
+              <td>Related British type</td>
+              <td>Black Silver Shaded British Shorthair</td>
+              <td><code>BRI ns 11</code></td>
+              <td>Silver or near-white base with black tipping; visually related but not golden.</td>
+              <td><span class="tag medium">Medium</span></td>
+              <td>High</td>
+              <td>Weekly brushing</td>
+              <td>Buyers comparing golden versus silver contrast</td>
+              <td>Do not confuse silver shaded listings with golden shaded listings.</td>
+            </tr>
+
+            <tr>
+              <td>Related British type</td>
+              <td>Blue British Shorthair</td>
+              <td><code>BRI a</code></td>
+              <td>Solid blue-gray coat; the best-known British Shorthair color.</td>
+              <td><span class="tag common">Common</span></td>
+              <td>Medium</td>
+              <td>Weekly brushing</td>
+              <td>First-time British Shorthair owners</td>
+              <td>Good baseline comparison for price, temperament, and grooming expectations.</td>
+            </tr>
+
+            <tr>
+              <td>Related British type</td>
+              <td>British Longhair Golden Shaded</td>
+              <td><code>BLH ny 11</code></td>
+              <td>Golden shaded British-type cat with a longer, fuller coat.</td>
+              <td><span class="tag rare">Rare</span></td>
+              <td>High to premium</td>
+              <td>Frequent brushing</td>
+              <td>Homes willing to handle higher coat maintenance</td>
+              <td>Confirm whether the cat is registered as British Longhair, not simply a fluffy shorthair kitten.</td>
+            </tr>
+
+            <tr>
+              <td>Related British type</td>
+              <td>British Longhair Blue Golden Shaded</td>
+              <td><code>BLH ay 11</code></td>
+              <td>Longhair version of blue golden shading with soft gray-blue tipping.</td>
+              <td><span class="tag very-rare">Very rare</span></td>
+              <td>Premium</td>
+              <td>Frequent brushing</td>
+              <td>Experienced owners who want pastel color and long coat</td>
+              <td>Ask about mat prevention, coat care routine, and grooming history.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="buyer-checks">
+      <h2>Buyer Check Matrix</h2>
+      <div class="two-col">
+        <div class="mini-card">
+          <h3>Documents to Request</h3>
+          <ul>
+            <li>Pedigree or registration paperwork</li>
+            <li>Vaccination and deworming records</li>
+            <li>Written health guarantee or contract</li>
+            <li>Parent cat information and photos</li>
+            <li>Genetic or breed-relevant health screening when available</li>
+          </ul>
+        </div>
+
+        <div class="mini-card">
+          <h3>Red Flags</h3>
+          <ul>
+            <li>No paperwork for a premium-priced kitten</li>
+            <li>Only heavily filtered photos</li>
+            <li>No parent cats shown</li>
+            <li>No vaccination record</li>
+            <li>Pressure to pay before questions are answered</li>
+          </ul>
+        </div>
+
+        <div class="mini-card">
+          <h3>Best Questions to Ask</h3>
+          <ul>
+            <li>What is the kitten’s registered color code?</li>
+            <li>Are both parents British Shorthair or British Longhair?</li>
+            <li>How does the coat usually develop by 6–12 months?</li>
+            <li>What socialization has the kitten received?</li>
+            <li>Can I see natural-light photos or videos?</li>
+          </ul>
+        </div>
+
+        <div class="mini-card">
+          <h3>Care Snapshot</h3>
+          <ul>
+            <li>Brush short coats weekly; brush long coats more often.</li>
+            <li>Use portion control because British cats can gain weight easily.</li>
+            <li>Provide calm indoor enrichment and gentle play.</li>
+            <li>Schedule routine vet checks.</li>
+            <li>Keep litter boxes clean and stress low.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2>FAQ / Troubleshooting</h2>
+
+      <details>
+        <summary>Is “golden shaded” the same as “golden shell”?</summary>
+        <p>
+          No. In buyer-facing terms, shaded usually means more visible tipping, while shell
+          usually means lighter tipping concentrated near the outer coat. Registry handling
+          can vary, so always check the official paperwork.
+        </p>
+      </details>
+
+      <details>
+        <summary>Why does my golden shaded kitten look pale?</summary>
+        <p>
+          Golden shaded kittens often develop stronger coat tone and tipping as they mature.
+          Ask the breeder for photos of older kittens from the same lines.
+        </p>
+      </details>
+
+      <details>
+        <summary>Is a blue golden British Shorthair actually blue?</summary>
+        <p>
+          “Blue” in cat color terminology usually means a diluted gray-blue tone. A blue
+          golden shaded cat has cooler tipping over a golden base, not a solid blue coat.
+        </p>
+      </details>
+
+      <details>
+        <summary>Which variant is easiest for a first-time owner?</summary>
+        <p>
+          A British Shorthair with a short coat is usually easier than a British Longhair.
+          For first-time buyers, breeder quality, health records, and temperament matter
+          more than chasing the rarest color.
+        </p>
+      </details>
+
+      <details>
+        <summary>Should I pay more for a rare color?</summary>
+        <p>
+          Rare colors can cost more, but rarity alone is not proof of quality. Prioritize
+          ethical breeding, health documentation, socialization, and transparent paperwork.
+        </p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>
+        Static HTML reference page. No frameworks, no scripts, no tracking.
+        Built for GitHub Pages or any static host.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
